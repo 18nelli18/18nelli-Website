@@ -1,7 +1,7 @@
 # Setup IA
 
 <!-- date: 26/08/2026 -->
-<!-- modified: 21/09/2026 -->
+<!-- modified: 15/11/2026 -->
 
 *26/08/26*
 
@@ -272,7 +272,7 @@ Tu peux t'inspirer de ce github https://github.com/amosblomqvist/learn qui a ét
 
 Le setup est disponible sur mon github:
 
-[https://github.com/18nelli18/PiCB](https://github.com/18nelli18/PiCB)
+[https://github.com/18nelli18/PiLearn](https://github.com/18nelli18/PiLearn)
 
 *Mardi 15/09/2026:*
 
