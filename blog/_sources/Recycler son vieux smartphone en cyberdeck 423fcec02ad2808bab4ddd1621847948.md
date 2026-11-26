@@ -25,6 +25,10 @@ Voici un schéma qui explique à peut près ce que j’ai en tête
 
 La partie supérieure contient l’écran. Je veux un bel écran avec un résolution agréable. Sur la partie inférieure, on aura le chassi du téléphone découpé (il ne rentre pas sinon), avec de préférence de la ventilation. Par dessus viendra se fixer un min clavier simple. On aura un port USB-C et un MicroSD.
 
+La partie de l’écran sera peut être plus lourde que la partie clavier. Un pieds pour téléphone pourra retenir et ajuste l’écran
+
+![Capture_decran_2026-11-26_a_08.47.24.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_08.47.24.png)
+
 ### Conception d’un clavier.
 
 Je souhaiterai intégré dans le cyberdeck un clavier.  J’aime bien le Keebdeck mais il est pas vraiment adapté à la taille de ma boîte et il n’est plus disponible.
