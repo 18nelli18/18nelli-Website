@@ -46,3 +46,7 @@ J’ai donc conçu une premiere version de clavier USB-C basée sur la puce RP20
 Il reste énormément de place et la conception va évoluer pour correspondre au vraie contrainte de ma boite.
 
 ### Branchement du systeme
+
+### Ecran
+
+![Capture_decran_2026-11-26_a_08.56.31.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_08.56.31.png)
