@@ -43,7 +43,7 @@ J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2
 
 ![image 2.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%202.png)
 
-J’ai commandé pour 15.18\$ 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3.
+J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier.
 
 ### Branchement du systeme
 
