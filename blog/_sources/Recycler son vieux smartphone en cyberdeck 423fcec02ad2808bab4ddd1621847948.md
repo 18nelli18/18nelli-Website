@@ -1,7 +1,7 @@
 # Recycler son vieux smartphone en cyberdeck
 
 <!-- date: 25/11/2026 -->
-<!-- modified: 26/11/2026 -->
+<!-- modified: 27/11/2026 -->
 
 *Mercredi 25 novembre 2026*
 
@@ -35,15 +35,15 @@ Je souhaiterai intégré dans le cyberdeck un clavier.  J’aime bien le Keebdec
 
 ![Capture_decran_2026-11-26_a_00.01.17.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_00.01.17.png)
 
-J’ai donc conçu une premiere version de clavier USB-C basée sur la puce RP2030.
+J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2040 :
 
-![Capture_decran_2026-11-26_a_00.02.49.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_00.02.49.png)
+![image.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image.png)
 
-![Capture_decran_2026-11-26_a_00.02.36.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_00.02.36.png)
+![image 1.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%201.png)
 
-![Capture_decran_2026-11-26_a_00.07.44.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_00.07.44.png)
+![image 2.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%202.png)
 
-Il reste énormément de place et la conception va évoluer pour correspondre au vraie contrainte de ma boite.
+J’ai commandé pour 15.18\$ 5 PCB chez JLC, donc environ 3euro la carte.
 
 ### Branchement du systeme
 
