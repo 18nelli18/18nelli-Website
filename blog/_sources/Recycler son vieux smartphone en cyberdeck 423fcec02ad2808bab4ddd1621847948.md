@@ -29,6 +29,8 @@ La partie de l’écran sera peut être plus lourde que la partie clavier. Un pi
 
 ![Capture_decran_2026-11-26_a_08.47.24.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_08.47.24.png)
 
+Je pense que je modéliserai la boite une fois que j’aurai tout mes composants en mains, plutôt que de s’arracher la tête à tout faire rentrer dans une boite trop petite.
+
 ### Conception d’un clavier.
 
 Je souhaiterai intégré dans le cyberdeck un clavier.  J’aime bien le Keebdeck mais il est pas vraiment adapté à la taille de ma boîte et il n’est plus disponible.
@@ -48,3 +50,5 @@ J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai
 ### Branchement du systeme
 
 ### Ecran
+
+[https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D](https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D)
