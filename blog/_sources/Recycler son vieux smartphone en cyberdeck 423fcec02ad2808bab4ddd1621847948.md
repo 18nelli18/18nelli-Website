@@ -73,7 +73,7 @@ J’ai trouvé un GPS TomTom chez moi, qui possède une dalle tactile résistive
 
 Etant donné qu’il n’existe aucune carte mère dispo pour convertir la nappe en HMDI, je vais devoir passer un peu de temps à reverse-engineerer tout ça.
 
-Après une premier observation, on peut facilement identifier les pistes d’alim / de masse (en gros les plus epaisse). Les pistes 43 42 41 se rejoignent et sont reliées à un G1562. Les pistes 1 et 2 parte à larrière du FPC vers des pad + et -, surement pour le retro-éclairage de l’écran. Les pistes 50 49 48 et 47 partes elles aussi à l’arrière du FPC vers les pistes de la nappes de la dalle tactile. On
+Après une premier observation, on peut facilement identifier les pistes d’alim / de masse (en gros les plus epaisse). Les pistes 43 42 41 se rejoignent et sont reliées à un G1562. Les pistes 1 et 2 parte à larrière du FPC vers des pad + et -, surement pour le retro-éclairage de l’écran. Les pistes 50 49 48 et 47 partes elles aussi à l’arrière du FPC vers les pistes de la nappes de la dalle tactile. On a le VGH à 15V et le VGL à -10V, VDDA à 12V et VDDD à 2V2 . Ce document explique l’utilité des différentes alimentation d’un LCD : [Functions of AVDD STV VGL VCOM VGH](https://fr.scribd.com/document/922807252/Functions-of-AVDD-STV-VGL-VCOM-VGH-t-con-signals).
 
 ![image 8.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%208.png)
 
