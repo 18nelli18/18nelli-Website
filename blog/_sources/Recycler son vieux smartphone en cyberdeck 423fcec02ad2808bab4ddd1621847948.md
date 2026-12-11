@@ -71,6 +71,12 @@ J’ai trouvé un GPS TomTom chez moi, qui possède une dalle tactile résistive
 
 ![image 7.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%207.png)
 
-La dalle
+Etant donné qu’il n’existe aucune carte mère dispo pour convertir la nappe en HMDI, je vais devoir passer un peu de temps à reverse-engineerer tout ça.
+
+Après une premier observation, on peut facilement identifier les pistes d’alim / de masse (en
+
+![image 8.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%208.png)
+
+Au
 
 [https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D](https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D)
