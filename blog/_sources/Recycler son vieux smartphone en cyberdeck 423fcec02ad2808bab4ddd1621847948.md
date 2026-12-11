@@ -11,11 +11,11 @@ Mon objectif est d’avoir un appareil qui propose un système linux complet (te
 
 ### Configuration système
 
-Dans un premier temps, j’ai flasher UN1CA, une version allégé de OneUI 8. Puis j’ai donné la main à Opus5.5 pour qu’il applique des taches d’optimisation, et d’installation du Linux. Globalement, on désactive la quasi totalité des services android, mise à part le wifi et ceux nécessaire au fonctionnement du téléphone, puis on installe Termux qui permet d’accéder à un terminal Linux. Beaucoup de paramétrage plus tard, tailscale d’activer, Debian 13 d’installer etc, et on arrive à un petit serveur linux fonctionnel et stable, disponible même depuis l’extérieur !
+Dans un premier temps, j’ai flasher UN1CA, une version allégé de OneUI 8. Puis j’ai donné la main à Opus5.5 pour qu’il applique des taches d’optimisation, et d’installation du Linux. Globalement, on désactive la quasi totalité des services android, mise à part le wifi et ceux nécessaire au fonctionnement du téléphone, puis on installe Termux qui permet d’accéder à un terminal Linux. Beaucoup de paramétrage plus tard, tailscale d’activer, Debian 13 d’installer etc, et on arrive à un petit serveur Linux fonctionnel et stable, disponible même depuis l’extérieur !
 
 ![Capture_decran_2026-11-25_a_23.59.06.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-25_a_23.59.06.png)
 
-## Prototypage
+## Prototypage du cyberdeck
 
 ### Planification
 
@@ -33,7 +33,7 @@ Je pense que je modéliserai la boite une fois que j’aurai tout mes composants
 
 ### Conception d’un clavier.
 
-Je souhaiterai intégré dans le cyberdeck un clavier.  J’aime bien le Keebdeck mais il est pas vraiment adapté à la taille de ma boîte et il n’est plus disponible.
+Je souhaiterai intégré un clavier. J’aime bien le Keebdeck mais il est pas vraiment adapté à la taille de ma boîte et il n’est plus disponible.
 
 ![Capture_decran_2026-11-26_a_00.01.17.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/Capture_decran_2026-11-26_a_00.01.17.png)
 
@@ -45,7 +45,7 @@ J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2
 
 ![image 2.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%202.png)
 
-J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier. Pour amortir un peu le prix peut être que je mettrai en vente ceux en trop.
+J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier.
 
 *Vendredi 11 décembre 2026*
 
@@ -82,3 +82,9 @@ Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’ac
 ![image 9.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%209.png)
 
 [https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D](https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D)
+
+### Connectivité
+
+J’ai commandé ce hub très basique sur aliexpress. Je vais voir s’il est possible de le demonter pour l’intégrer au cyberdeck.
+
+![image 10.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png)
