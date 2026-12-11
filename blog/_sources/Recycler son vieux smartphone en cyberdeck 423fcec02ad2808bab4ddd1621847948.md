@@ -45,7 +45,7 @@ J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2
 
 ![image 2.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%202.png)
 
-J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier.
+J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur Aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier.
 
 *Vendredi 11 décembre 2026*
 
@@ -61,11 +61,9 @@ Après 2 tentatives raté, j’ai réussi à assembler et faire fonctionner le c
 
 ### Ecran
 
-*Vendredi 11 décemebre 2026*
+*Vendredi 11 décembre 2026*
 
-Maintenant que le clavier est fini, je passe à la dalle. J’ai envisagé d’acheter un écran déjà tout prêt, mais je me dit que çe serait mieux d’en recycler un provenant d’un autre appareil. J
-
-J’ai trouvé un GPS TomTom chez moi, qui possède une dalle tactile résistive qui serait parfaite pour mon projet :
+Maintenant que le clavier est fini, je passe à la dalle. J’ai envisagé d’acheter un écran déjà tout prêt, mais je me dit que ce serait mieux d’en recycler un provenant d’un autre appareil. J’ai trouvé un GPS TomTom chez moi, qui possède une dalle tactile résistive qui serait parfaite pour mon projet :
 
 ![image 6.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%206.png)
 
@@ -77,7 +75,7 @@ Après une premier observation, on peut facilement identifier les pistes d’ali
 
 ![image 8.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%208.png)
 
-Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’acceder au 50 pin du FPC sur des broches 2.54mm:
+Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’accder au 50 pin du FPC sur des broches 2.54mm:
 
 ![image 9.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%209.png)
 
