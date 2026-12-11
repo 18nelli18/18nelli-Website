@@ -75,7 +75,7 @@ Après une premier observation, on peut facilement identifier les pistes d’ali
 
 ![image 8.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%208.png)
 
-Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’accder au 50 pin du FPC sur des broches 2.54mm:
+Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’accéder au 50 pin du FPC sur des broches 2.54mm:
 
 ![image 9.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%209.png)
 
