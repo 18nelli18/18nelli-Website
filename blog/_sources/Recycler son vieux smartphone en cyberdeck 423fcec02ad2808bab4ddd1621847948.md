@@ -1,7 +1,7 @@
 # Recycler son vieux smartphone en cyberdeck
 
 <!-- date: 25/11/2026 -->
-<!-- modified: 28/11/2026 -->
+<!-- modified: 11/12/2026 -->
 
 *Mercredi 25 novembre 2026*
 
@@ -47,7 +47,15 @@ J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2
 
 J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier. Pour amortir un peu le prix peut être que je mettrai en vente ceux en trop.
 
-### Branchement du systeme
+*Vendredi 11 décemebre 2026*
+
+Après 2 tentatives raté, j’ai réussi à assembler et faire fonctionner le clavier. J’ai flasher le firmware QMK avec le bon paramétrage de touches.
+
+[MiniCyberKey\_qmk.uf2](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/MiniCyberKey_qmk.uf2)
+
+![image 3.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%203.png)
+
+![image 4.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%204.png)
 
 ### Ecran
 
