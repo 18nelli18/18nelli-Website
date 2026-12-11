@@ -77,4 +77,6 @@ Après une premier observation, on peut facilement identifier les pistes d’ali
 
 ![image 8.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%208.png)
 
+Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet
+
 [https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D](https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D)
