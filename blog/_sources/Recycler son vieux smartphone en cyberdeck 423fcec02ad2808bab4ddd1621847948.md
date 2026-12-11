@@ -47,7 +47,7 @@ J’ai donc conçu une première version de clavier USB-C basée sur la puce RP2
 
 J’ai commandé 15.18\$ les 5 PCB chez JLC, donc environ 3euro la carte. J’ai payé 32,52euro pour les composant chez TME, assez pour en faire 3, et les diodes + boutons pour 23euro sur aliexpress (assez pour en faire 3 aussi). Donc ça me reviens, à l’unité, à 21euro le clavier. Pour amortir un peu le prix peut être que je mettrai en vente ceux en trop.
 
-*Vendredi 11 décemebre 2026*
+*Vendredi 11 décembre 2026*
 
 Après 2 tentatives raté, j’ai réussi à assembler et faire fonctionner le clavier. J’ai flasher le firmware QMK avec le bon paramétrage de touches.
 
@@ -57,6 +57,20 @@ Après 2 tentatives raté, j’ai réussi à assembler et faire fonctionner le c
 
 ![image 4.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%204.png)
 
+![image 5.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%205.png)
+
 ### Ecran
+
+*Vendredi 11 décemebre 2026*
+
+Maintenant que le clavier est fini, je passe à la dalle. J’ai envisagé d’acheter un écran déjà tout prêt, mais je me dit que çe serait mieux d’en recycler un provenant d’un autre appareil. J
+
+J’ai trouvé un GPS TomTom chez moi, qui possède une dalle tactile résistive qui serait parfaite pour mon projet :
+
+![image 6.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%206.png)
+
+![image 7.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%207.png)
+
+La dalle
 
 [https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D](https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMoreOtherSeller&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3A6dd8c25a-d0bd-4bf2-9e73-1917548f9a01%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%221323%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D)
