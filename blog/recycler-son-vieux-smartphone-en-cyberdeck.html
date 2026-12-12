@@ -156,7 +156,12 @@ images. Si on veut afficher de la vidéo à 60 fps, on doit écrire 60 ×
 coups. À la fin d’une ligne (800 coups d’horloge), on ajoute un temps
 mort de , historiquement lié au écran à tube, ou image etait dessiné par
 un faisceau, et qu’il fallait un temps pour que ce faisceau s’éteigne
-pour revenir à la ligne et se rallumer.</p>
+pour revenir à la ligne et se rallumer. Pour indiquer si le coup
+afficher ou non un pixel on utilise DE qui vaut 1 pour afficher et 0
+pendant les temps morts. Pour indiquer qu’un retour à la ligne est
+produit on utilise HS. Idem pour les changement d’image (passage de la
+dernière ligne à ligne du bas), on a un temps mort et VS pour indiqué le
+changement. Dans les faits, un écran peut se passer de VS</p>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
