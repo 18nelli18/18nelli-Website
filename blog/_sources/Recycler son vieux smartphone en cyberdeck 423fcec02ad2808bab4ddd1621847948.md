@@ -99,11 +99,15 @@ Les blanking sont standardisé et des valeurs habituelles pour une dalle 800 x 4
 
 - **Vitesse de clock**
 
-Maintenant qu’on connais les délais supplémentaire engendré par le blanking, on peut calculer la vitesse nécéssaire de l’horloge pour afficher à 60fps:
+Maintenant qu’on connais les délais supplémentaire engendré par le blanking, on peut calculer la vitesse nécéssaire de l’horloge pour afficher à 60 fps:
 
 Ligne verticale : 800 + 256 = 1056 coup d’horloges  
 Longueur d'une image : 480 + 22 + 10 + 13 = 525 lignes  
-Nombre de coups total : 1056 x 525 = 554
+Nombre de coups total : 1056 x 525 = 554 400 coups d’horloges par images  
+Vitesse de clock nécessaire en 60fps :  554 400 x 60 images/s = 33 264 000 Hz, soit 33,264 MHz.
+
+- **Signaux**
+- 
 
 ### Connectivité
 

@@ -180,10 +180,17 @@ dalle 800 x 480 sont 256 et 45.</p>
 </ul>
 <p>Maintenant qu’on connais les délais supplémentaire engendré par le
 blanking, on peut calculer la vitesse nécéssaire de l’horloge pour
-afficher à 60fps:</p>
+afficher à 60 fps:</p>
 <p>Ligne verticale : 800 + 256 = 1056 coup d’horloges<br />
 Longueur d’une image : 480 + 22 + 10 + 13 = 525 lignes<br />
-Nombre de coups total : 1056 x 525 = 554</p>
+Nombre de coups total : 1056 x 525 = 554 400 coups d’horloges par
+images<br />
+Vitesse de clock nécessaire en 60fps : 554 400 x 60 images/s = 33 264
+000 Hz, soit 33,264 MHz.</p>
+<ul>
+<li><strong>Signaux</strong></li>
+<li></li>
+</ul>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
