@@ -151,7 +151,10 @@ position du pixel balayé, le circuit intègre 2 compteurs
 <code>h_cnt</code> la colonne et <code>v_cnt</code> la ligne. Notre
 dalle fait 800 × 480 pixels donc 384 000 pixel à écrire pour chaque
 images. Si on veut afficher de la vidéo à 60 fps, on doit écrire 60 ×
-384 000 = 23 040 000 de pixel chaque seconde</p>
+384 000 = 23 040 000 de pixel chaque seconde.</p>
+<p>En réalité, l’horloge n’écrit pas en continu des pixels à chaque
+coups. À la fin d’une ligne (800 coups d’horloge), on ajoute un temps
+mort, historiquement lié au écran à</p>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
