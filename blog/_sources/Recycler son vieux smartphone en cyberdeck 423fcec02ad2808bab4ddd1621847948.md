@@ -107,10 +107,22 @@ Nombre de coups total : 1056 x 525 = 554 400 coups d’horloges par images
 Vitesse de clock nécessaire en 60fps :  554 400 x 60 images/s = 33 264 000 Hz, soit 33,264 MHz.
 
 - **Signaux**
-- 
+
+On a donc
+
+| `DCLK` | L’horloge : un pixel par période (≈ 30 ns) |
+| --- | --- |
+| `DE` | Data Enable : vaut 1 quand le pixel présenté doit être affiché. |
+| `HS`  (inutile en dalle DE) | Impulsion de synchro horizontale, une par ligne. |
+| `VS` (inutile en dalle DE) | Impulsion de synchro verticale, une par image. |
+| `R, G, B` | Les 24 bits de couleur du pixel. |
+
+Pour qu’une donnée lue soit stable (qu’on ne lise par une valeurs en cours de changement etc), on défini DCLK comme l’inverse de la clock interne du circuit. Grâce à ça, un bit de pixel est générer sur le front montant de la clock interne, et DLCK ne le lit qu’a la moité de la durée, pile au milieu :
+
+![image 10.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png)
 
 ### Connectivité
 
 J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il est possible de le demonter pour l’intégrer au cyberdeck.
 
-![image 10.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png)
+![image 11.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2011.png)

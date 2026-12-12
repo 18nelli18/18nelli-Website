@@ -189,13 +189,51 @@ Vitesse de clock nécessaire en 60fps : 554 400 x 60 images/s = 33 264
 000 Hz, soit 33,264 MHz.</p>
 <ul>
 <li><strong>Signaux</strong></li>
-<li></li>
 </ul>
+<p>On a donc</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th><code>DCLK</code></th>
+<th>L’horloge : un pixel par période (≈ 30 ns)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DE</code></td>
+<td>Data Enable : vaut 1 quand le pixel présenté doit être affiché.</td>
+</tr>
+<tr>
+<td><code>HS</code> (inutile en dalle DE)</td>
+<td>Impulsion de synchro horizontale, une par ligne.</td>
+</tr>
+<tr>
+<td><code>VS</code> (inutile en dalle DE)</td>
+<td>Impulsion de synchro verticale, une par image.</td>
+</tr>
+<tr>
+<td><code>R, G, B</code></td>
+<td>Les 24 bits de couleur du pixel.</td>
+</tr>
+</tbody>
+</table>
+<p>Pour qu’une donnée lue soit stable (qu’on ne lise par une valeurs en
+cours de changement etc), on défini DCLK comme l’inverse de la clock
+interne du circuit. Grâce à ça, un bit de pixel est générer sur le front
+montant de la clock interne, et DLCK ne le lit qu’a la moité de la
+durée, pile au milieu :</p>
+<div class="img-single">
+<img src="_sources/Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png" alt="image 10.png" />
+</div>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
 <div class="img-single">
-<img src="_sources/Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png" alt="image 10.png" />
+<img src="_sources/Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2011.png" alt="image 11.png" />
 </div>
     </article>
   </body>
