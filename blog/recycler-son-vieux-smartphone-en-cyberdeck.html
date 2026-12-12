@@ -148,7 +148,10 @@ bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité
 d’une clock (qu’on devra identifié dans nos 26 fils restants). Le
 balayage se fait de gauche à droite et de haut en bas. Pour connaitre la
 position du pixel balayé, le circuit intègre 2 compteurs
-<code>h_cnt</code> la colonne et <code>v_cnt</code> la ligne.</p>
+<code>h_cnt</code> la colonne et <code>v_cnt</code> la ligne. Notre
+dalle fait 800 × 480 pixels donc 384 000 pixel à écrire pour chaque
+images. Si on veut afficher de la vidéo à 60 fps, on doit écrire 60 ×
+384 000 = 23 040 000 de pixel chaque seconde</p>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>

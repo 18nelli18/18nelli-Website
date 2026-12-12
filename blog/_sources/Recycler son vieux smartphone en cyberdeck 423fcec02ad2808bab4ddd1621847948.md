@@ -85,7 +85,7 @@ Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’ac
 
 Il reste 26 fils non déterminés. Parmi eux, il y a probablement 24 fils lié à la couleurs :
 
-Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le vert et 8 pour le bleu). Pour qu’une image soit affiché, un contrôleur envoi successivement les valeurs de pixels sur la nappe, 24 bits par 24 bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité d’une clock (qu’on devra identifié dans nos 26 fils restants). Le balayage se fait de gauche à droite et de haut en bas. Pour connaitre la position du pixel balayé, le circuit intègre 2 compteurs `h_cnt`  la colonne et `v_cnt` la ligne.
+Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le vert et 8 pour le bleu). Pour qu’une image soit affiché, un contrôleur envoi successivement les valeurs de pixels sur la nappe, 24 bits par 24 bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité d’une clock (qu’on devra identifié dans nos 26 fils restants). Le balayage se fait de gauche à droite et de haut en bas. Pour connaitre la position du pixel balayé, le circuit intègre 2 compteurs `h_cnt`  la colonne et `v_cnt` la ligne. Notre dalle fait 800 × 480 pixels donc 384 000 pixel à écrire pour chaque images. Si on veut afficher de la vidéo à 60 fps, on doit écrire 60 × 384 000 = 23 040 000 de pixel chaque seconde
 
 ### Connectivité
 
