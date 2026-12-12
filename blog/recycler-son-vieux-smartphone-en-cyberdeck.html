@@ -141,10 +141,16 @@ href="https://fr.aliexpress.com/item/1005005292813240.html?gps-id=pcDetailTopMor
 <p>Il reste 26 fils non déterminés. Parmi eux, il y a probablement 24
 fils lié à la couleurs :</p>
 <p>Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque
-pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour
-le</p>
+pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le
+vert et 8 pour le bleu). Pour qu’une image soit affiché, un contrôleur
+envoi successivement les valeurs de pixels sur la nappe, 24 bits par 24
+bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité
+d’une clock (qu’on devra identifié dans nos 26 fils restants). Le
+balayage se fait de gauche à droite et de haut en bas. Pour connaitre la
+position du pixel balayé, le circuit intègre 2 compteurs
+<code>h_cnt</code> la colonne et <code>v_cnt</code> la ligne.</p>
 <h3 id="connectivité">Connectivité</h3>
-<p>J’ai commandé ce hub très basique sur aliexpress. Je vais voir s’il
+<p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
 <div class="img-single">
 <img src="_sources/Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png" alt="image 10.png" />

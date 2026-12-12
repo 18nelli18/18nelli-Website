@@ -85,10 +85,10 @@ Pour faciliter la suite du RE, j’ai acheter une petite carte qui permet d’ac
 
 Il reste 26 fils non déterminés. Parmi eux, il y a probablement 24 fils lié à la couleurs :
 
-Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le
+Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le vert et 8 pour le bleu). Pour qu’une image soit affiché, un contrôleur envoi successivement les valeurs de pixels sur la nappe, 24 bits par 24 bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité d’une clock (qu’on devra identifié dans nos 26 fils restants). Le balayage se fait de gauche à droite et de haut en bas. Pour connaitre la position du pixel balayé, le circuit intègre 2 compteurs `h_cnt`  la colonne et `v_cnt` la ligne.
 
 ### Connectivité
 
-J’ai commandé ce hub très basique sur aliexpress. Je vais voir s’il est possible de le demonter pour l’intégrer au cyberdeck.
+J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il est possible de le demonter pour l’intégrer au cyberdeck.
 
 ![image 10.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png)
