@@ -1,7 +1,7 @@
 # Recycler son vieux smartphone en cyberdeck
 
 <!-- date: 25/11/2026 -->
-<!-- modified: 11/12/2026 -->
+<!-- modified: 12/12/2026 -->
 
 *Mercredi 25 novembre 2026*
 
