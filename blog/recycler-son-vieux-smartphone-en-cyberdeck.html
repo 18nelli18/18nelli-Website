@@ -161,7 +161,13 @@ afficher ou non un pixel on utilise DE qui vaut 1 pour afficher et 0
 pendant les temps morts. Pour indiquer qu’un retour à la ligne est
 produit on utilise HS. Idem pour les changement d’image (passage de la
 dernière ligne à ligne du bas), on a un temps mort et VS pour indiqué le
-changement. Dans les faits, un écran peut se passer de VS</p>
+changement. Dans les faits, un écran peut se passer de VS/HS et déduire
+le changement d’image grâce à la durée de DE (DE court = changement de
+ligne, DE long = changement d’image).</p>
+<p>Vu qu’on a 26 fils restant, dont probablement 24 pour les couleurs,
+les 2 dernière seront surement pour la DCLOCK qui cadence l’écriture et
+pour DE.</p>
+<p>Les valeurs de</p>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>

@@ -87,7 +87,11 @@ Il reste 26 fils non déterminés. Parmi eux, il y a probablement 24 fils lié �
 
 Sur un écran RGB 24bit, on a une grille de pixel, avec pour chaque pixel une valeur de 8bit par couleur (8bit pour le rouge, 8bit pour le vert et 8 pour le bleu). Pour qu’une image soit affiché, un contrôleur envoi successivement les valeurs de pixels sur la nappe, 24 bits par 24 bits. Un pixel est écrit par front montant d’horloge, d’ou la nécessité d’une clock (qu’on devra identifié dans nos 26 fils restants). Le balayage se fait de gauche à droite et de haut en bas. Pour connaitre la position du pixel balayé, le circuit intègre 2 compteurs `h_cnt`  la colonne et `v_cnt` la ligne. Notre dalle fait 800 × 480 pixels donc 384 000 pixel à écrire pour chaque images. Si on veut afficher de la vidéo à 60 fps, on doit écrire 60 × 384 000 = 23 040 000 de pixel chaque seconde.
 
-En réalité, l’horloge n’écrit pas en continu des pixels à chaque coups. À la fin d’une ligne (800 coups d’horloge), on ajoute un temps mort de , historiquement lié au écran à tube, ou image etait dessiné par un faisceau, et qu’il fallait un temps pour que ce faisceau s’éteigne pour revenir à la ligne et se rallumer. Pour indiquer si le coup afficher ou non un pixel on utilise DE qui vaut 1 pour afficher et 0 pendant les temps morts. Pour indiquer qu’un retour à la ligne est produit on utilise HS. Idem pour les changement d’image (passage de la dernière ligne à ligne du bas), on a un temps mort et VS pour indiqué le changement. Dans les faits, un écran peut se passer de VS
+En réalité, l’horloge n’écrit pas en continu des pixels à chaque coups. À la fin d’une ligne (800 coups d’horloge), on ajoute un temps mort de , historiquement lié au écran à tube, ou image etait dessiné par un faisceau, et qu’il fallait un temps pour que ce faisceau s’éteigne pour revenir à la ligne et se rallumer. Pour indiquer si le coup afficher ou non un pixel on utilise DE qui vaut 1 pour afficher et 0 pendant les temps morts. Pour indiquer qu’un retour à la ligne est produit on utilise HS. Idem pour les changement d’image (passage de la dernière ligne à ligne du bas), on a un temps mort et VS pour indiqué le changement. Dans les faits, un écran peut se passer de VS/HS et déduire le changement d’image grâce à la durée de DE (DE court = changement de ligne, DE long = changement d’image).
+
+Vu qu’on a 26 fils restant, dont probablement 24 pour les couleurs, les 2 dernière seront surement pour la DCLOCK qui cadence l’écriture et pour DE.
+
+Les valeurs de
 
 ### Connectivité
 
