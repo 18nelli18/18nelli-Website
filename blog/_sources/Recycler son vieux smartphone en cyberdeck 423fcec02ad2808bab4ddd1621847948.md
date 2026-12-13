@@ -1,7 +1,7 @@
 # Recycler son vieux smartphone en cyberdeck
 
 <!-- date: 25/11/2026 -->
-<!-- modified: 12/12/2026 -->
+<!-- modified: 13/12/2026 -->
 
 *Mercredi 25 novembre 2026*
 
@@ -108,7 +108,7 @@ Vitesse de clock nécessaire en 60fps :  554 400 x 60 images/s = 33 264 000 Hz, 
 
 - **Signaux**
 
-On a donc
+On a donc :
 
 | `DCLK` | L’horloge : un pixel par période (≈ 30 ns) |
 | --- | --- |
@@ -120,6 +120,131 @@ On a donc
 Pour qu’une donnée lue soit stable (qu’on ne lise par une valeurs en cours de changement etc), on défini DCLK comme l’inverse de la clock interne du circuit. Grâce à ça, un bit de pixel est générer sur le front montant de la clock interne, et DLCK ne le lit qu’a la moité de la durée, pile au milieu :
 
 ![image 10.png](Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png)
+
+Voici une intégration de la générations des signaux de timings que j’ai écris en VHDL :
+
+```vhdl
+-- =============================================================
+-- video_timing.vhd
+-- Générateur de timings vidéo 
+-- Il compte les pixels (h_cnt) et les lignes (v_cnt), puis en
+-- déduit DE, HS, VS et la position (x, y) du pixel courant.
+-- Valeurs par défaut : 800x480
+-- =============================================================
+
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity video_timing is
+    generic ( -- Constantes de configuration 
+        -- Les paramètre horizontaux
+        H_ACTIVE : integer := 800; 
+        H_FRONT  : integer := 210; -- front porch
+        H_SYNC   : integer := 20; -- sync pulse
+        H_BACK   : integer := 26; -- back porch
+
+        -- Les paramètres verticaux
+        V_ACTIVE : integer := 480;
+        V_FRONT  : integer := 22; -- front porch
+        V_SYNC   : integer := 10; -- sync pulse
+        V_BACK   : integer := 13; -- back porch
+
+        SYNC_POL : std_logic := '0'  -- syncro à l'état bas (pour HS et VS)
+    );
+
+    port(
+        clk : in std_logic; -- horloge DCLK
+        rst : in std_logic; -- reset synchrone
+        de : out std_logic; -- Data Enable
+        hs : out std_logic; -- Horizontal Sync
+        vs : out std_logic; -- Vertical Sync
+        x : out natural range 0 to H_ACTIVE + H_FRONT + H_SYNC + H_BACK - 1; -- position horizontale du pixel courant
+        y : out natural range 0 to V_ACTIVE + V_FRONT + V_SYNC + V_BACK - 1; -- position verticale du pixel courant
+        new_frame : out std_logic  -- signal de début de nouvelle image
+    );
+end entity video_timing;
+
+architecture rtl of video_timing is
+    -- Longueurs totales de la ligne et de l'image
+    constant H_TOTAL : positive := H_ACTIVE + H_FRONT + H_SYNC + H_BACK; -- nombre total de pixels par ligne
+    constant V_TOTAL : positive := V_ACTIVE + V_FRONT + V_SYNC + V_BACK; -- nombre total de lignes par image
+    
+    -- Positions de début et de fin des signaux de synchronisation
+    constant HS_START : positive := H_ACTIVE + H_FRONT; -- position du début de la syncro horizontale
+    constant HS_END : positive := H_ACTIVE + H_FRONT + H_SYNC; -- position de la fin de la syncro horizontale
+    constant VS_START : positive := V_ACTIVE + V_FRONT; -- position du début de la syncro verticale
+    constant VS_END : positive := V_ACTIVE + V_FRONT + V_SYNC; -- position de la fin de la syncro verticale
+
+    -- Compteurs de pixels et de lignes
+    signal h_cnt : natural range 0 to H_TOTAL - 1 := 0;
+    signal v_cnt : natural range 0 to V_TOTAL - 1 := 0;
+
+    counters : process(clk)
+    begin
+        if rising_edge(clk) then
+            if rst = '1' then
+                h_cnt <= 0;
+                v_cnt <= 0;
+            elsif h_cnt = H_TOTAL - 1 then
+                h_cnt <= 0;
+                if v_cnt = V_TOTAL - 1 then
+                    v_cnt <= 0;
+                else
+                    v_cnt <= v_cnt + 1;
+                end if;
+            else
+                h_cnt <= h_cnt + 1;
+            end if;
+        end if;
+    end process counters;
+
+    outputs : process(clk)
+    begin
+        if rising_edge(clk) then
+            if rst = '1' then
+                de <= '0';
+                hs    <= not SYNC_POL;
+                vs    <= not SYNC_POL;
+                x <= 0;
+                y <= 0;
+                new_frame <= '0';
+            else
+                -- Data Enable
+                if (h_cnt < H_ACTIVE) and (v_cnt < V_ACTIVE) then
+                    de <= '1';
+                else
+                    de <= '0';
+                end if;
+
+                -- Horizontal Sync
+                if (h_cnt >= HS_START) and (h_cnt < HS_END) then
+                    hs <= SYNC_POL;
+                else
+                    hs <= not SYNC_POL;
+                end if;
+
+                -- Vertical Sync
+                if (v_cnt >= VS_START) and (v_cnt < VS_END) then
+                    vs <= SYNC_POL;
+                else
+                    vs <= not SYNC_POL;
+                end if; 
+
+                -- Position du pixel courant
+                x <= h_cnt;
+                y <= v_cnt;
+
+                -- Signal de début de nouvelle image
+                if (h_cnt = 0) and (v_cnt = 0) then
+                    new_frame <= '1';
+                else
+                    new_frame <= '0';
+                end if;
+            end if;
+        end if;
+    end process outputs;
+end architecture rtl;
+```
 
 ### Connectivité
 

@@ -34,7 +34,7 @@
     </a>
 
     <article class="article">
-      <p class="article-meta">last modified: 12/12/2026</p>
+      <p class="article-meta">last modified: 13/12/2026</p>
 <p><em>Mercredi 25 novembre 2026</em></p>
 <p>Récemment, j’ai fais du tris dans des tiroirs que je n’avais pas
 fouiller depuis un bon bout de temps. Je suis tomber sur mon ancien
@@ -190,7 +190,7 @@ Vitesse de clock nécessaire en 60fps : 554 400 x 60 images/s = 33 264
 <ul>
 <li><strong>Signaux</strong></li>
 </ul>
-<p>On a donc</p>
+<p>On a donc :</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -229,6 +229,128 @@ durée, pile au milieu :</p>
 <div class="img-single">
 <img src="_sources/Recycler%20son%20vieux%20smartphone%20en%20cyberdeck/image%2010.png" alt="image 10.png" />
 </div>
+<p>Voici une intégration de la générations des signaux de timings que
+j’ai écris en VHDL :</p>
+<pre class="vhdl"><code>-- =============================================================
+-- video_timing.vhd
+-- Générateur de timings vidéo 
+-- Il compte les pixels (h_cnt) et les lignes (v_cnt), puis en
+-- déduit DE, HS, VS et la position (x, y) du pixel courant.
+-- Valeurs par défaut : 800x480
+-- =============================================================
+
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity video_timing is
+    generic ( -- Constantes de configuration 
+        -- Les paramètre horizontaux
+        H_ACTIVE : integer := 800; 
+        H_FRONT  : integer := 210; -- front porch
+        H_SYNC   : integer := 20; -- sync pulse
+        H_BACK   : integer := 26; -- back porch
+
+        -- Les paramètres verticaux
+        V_ACTIVE : integer := 480;
+        V_FRONT  : integer := 22; -- front porch
+        V_SYNC   : integer := 10; -- sync pulse
+        V_BACK   : integer := 13; -- back porch
+
+        SYNC_POL : std_logic := &#39;0&#39;  -- syncro à l&#39;état bas (pour HS et VS)
+    );
+
+    port(
+        clk : in std_logic; -- horloge DCLK
+        rst : in std_logic; -- reset synchrone
+        de : out std_logic; -- Data Enable
+        hs : out std_logic; -- Horizontal Sync
+        vs : out std_logic; -- Vertical Sync
+        x : out natural range 0 to H_ACTIVE + H_FRONT + H_SYNC + H_BACK - 1; -- position horizontale du pixel courant
+        y : out natural range 0 to V_ACTIVE + V_FRONT + V_SYNC + V_BACK - 1; -- position verticale du pixel courant
+        new_frame : out std_logic  -- signal de début de nouvelle image
+    );
+end entity video_timing;
+
+architecture rtl of video_timing is
+    -- Longueurs totales de la ligne et de l&#39;image
+    constant H_TOTAL : positive := H_ACTIVE + H_FRONT + H_SYNC + H_BACK; -- nombre total de pixels par ligne
+    constant V_TOTAL : positive := V_ACTIVE + V_FRONT + V_SYNC + V_BACK; -- nombre total de lignes par image
+    
+    -- Positions de début et de fin des signaux de synchronisation
+    constant HS_START : positive := H_ACTIVE + H_FRONT; -- position du début de la syncro horizontale
+    constant HS_END : positive := H_ACTIVE + H_FRONT + H_SYNC; -- position de la fin de la syncro horizontale
+    constant VS_START : positive := V_ACTIVE + V_FRONT; -- position du début de la syncro verticale
+    constant VS_END : positive := V_ACTIVE + V_FRONT + V_SYNC; -- position de la fin de la syncro verticale
+
+    -- Compteurs de pixels et de lignes
+    signal h_cnt : natural range 0 to H_TOTAL - 1 := 0;
+    signal v_cnt : natural range 0 to V_TOTAL - 1 := 0;
+
+    counters : process(clk)
+    begin
+        if rising_edge(clk) then
+            if rst = &#39;1&#39; then
+                h_cnt &lt;= 0;
+                v_cnt &lt;= 0;
+            elsif h_cnt = H_TOTAL - 1 then
+                h_cnt &lt;= 0;
+                if v_cnt = V_TOTAL - 1 then
+                    v_cnt &lt;= 0;
+                else
+                    v_cnt &lt;= v_cnt + 1;
+                end if;
+            else
+                h_cnt &lt;= h_cnt + 1;
+            end if;
+        end if;
+    end process counters;
+
+    outputs : process(clk)
+    begin
+        if rising_edge(clk) then
+            if rst = &#39;1&#39; then
+                de &lt;= &#39;0&#39;;
+                hs    &lt;= not SYNC_POL;
+                vs    &lt;= not SYNC_POL;
+                x &lt;= 0;
+                y &lt;= 0;
+                new_frame &lt;= &#39;0&#39;;
+            else
+                -- Data Enable
+                if (h_cnt &lt; H_ACTIVE) and (v_cnt &lt; V_ACTIVE) then
+                    de &lt;= &#39;1&#39;;
+                else
+                    de &lt;= &#39;0&#39;;
+                end if;
+
+                -- Horizontal Sync
+                if (h_cnt &gt;= HS_START) and (h_cnt &lt; HS_END) then
+                    hs &lt;= SYNC_POL;
+                else
+                    hs &lt;= not SYNC_POL;
+                end if;
+
+                -- Vertical Sync
+                if (v_cnt &gt;= VS_START) and (v_cnt &lt; VS_END) then
+                    vs &lt;= SYNC_POL;
+                else
+                    vs &lt;= not SYNC_POL;
+                end if; 
+
+                -- Position du pixel courant
+                x &lt;= h_cnt;
+                y &lt;= v_cnt;
+
+                -- Signal de début de nouvelle image
+                if (h_cnt = 0) and (v_cnt = 0) then
+                    new_frame &lt;= &#39;1&#39;;
+                else
+                    new_frame &lt;= &#39;0&#39;;
+                end if;
+            end if;
+        end if;
+    end process outputs;
+end architecture rtl;</code></pre>
 <h3 id="connectivité">Connectivité</h3>
 <p>J’ai commandé ce hub très basique sur Aliexpress. Je vais voir s’il
 est possible de le demonter pour l’intégrer au cyberdeck.</p>
