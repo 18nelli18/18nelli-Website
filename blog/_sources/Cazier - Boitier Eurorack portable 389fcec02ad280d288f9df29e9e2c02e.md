@@ -157,7 +157,9 @@ Un dernier point auquel je n’avais pas du tout réfléchis, c’est la répart
 
 *Dimanche 20 décembre 2026*
 
-Ça fait déjà un moment que j’ai reçu les plaques en aluminium et que je les ai assemblée
+Ça fait déjà un moment que j’ai reçu les plaques en aluminium et que je les ai montées sur sur le boitier. J’ai pu faire faire la plaque arrière en contreplaqué et bois. A terme j’aimerai quand même la faire en métal, je trouve l’aspect industriel et brut super cool. Le résultat est quand même super cool :
+
+![7a64b54e-ae6b-4b78-b504-cf9978c080b0.png](Cazier%20-%20Boitier%20Eurorack%20portable/7a64b54e-ae6b-4b78-b504-cf9978c080b0.png)
 
 ### Quête secondaire: faire ses propre câble d’alimentation
 
