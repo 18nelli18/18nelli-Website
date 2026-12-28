@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, shrink-to-fit=no"
     />
-    <title>Décoder des images de l’espaces !</title>
+    <title>Décoder des images de l’espace !</title>
     <link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,7 +28,7 @@
       background: url('../assets/img/dmontag.png') center / contain, rgb(0, 0, 0);
     "
   >
-    <h1 class="photoh1">Décoder des images de l’espaces !</h1>
+    <h1 class="photoh1">Décoder des images de l’espace !</h1>
     <a href="../blog.html" class="house-link">
       <img src="../assets/img/retour.png" alt="Retour" class="house-icon" />
     </a>
@@ -53,7 +53,7 @@ première fois dans l’espace par le satellite TIROS-8 envoyé en orbite en
 valider l’utilisation de l’APT dans la transmission d’image
 météorologique :</p>
 <div class="img-single">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image.png" alt="image.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image.png" alt="image.png" />
 </div>
 <p>Sa mission s’est terminé en 1964, quelques mois après son lancement
 car la camera infrarouge se dégradais, et à été définitivement désactivé
@@ -61,7 +61,7 @@ en 1967 😔. On peut toujours consulter sur <strong><a
 href="https://www.n2yo.com/?s=716&amp;live=1">ce site</a></strong> sa
 position en temps réel et son orbite.</p>
 <div class="img-row">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%201.png" alt="image 1.png" /><img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%202.png" alt="image 2.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%201.png" alt="image 1.png" /><img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%202.png" alt="image 2.png" />
 </div>
 <p>La partie “radio”, capté le signal avec une antenne etc, à l’aire
 super interessante et peut être que je m’y pencherai une autre fois,
@@ -72,16 +72,16 @@ traitement numérique du signal.</p>
 href="https://github.com/0jk6/noaa-apt-decoder">repo git</a> un fichier
 APT qui sera le signal à traiter pour ce projet :</p>
 <p><a
-href="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/noaa3.wav">noaa3.wav</a></p>
+href="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/noaa3.wav">noaa3.wav</a></p>
 <p>En passant le signal dans un décoder APT, on obtient le résultat que
 je cherche à reproduire:</p>
 <div class="img-single">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%203.png" alt="image 3.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%203.png" alt="image 3.png" />
 </div>
 <h3 id="caractéristique">Caractéristique</h3>
 <p>Voici une explication d’une frame APT</p>
 <div class="img-single">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%204.png" alt="image 4.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%204.png" alt="image 4.png" />
 </div>
 <p>Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un
 signal transmet 2 images chacune sur un canal, choisi par le satellite.
@@ -95,7 +95,7 @@ info prends 8 lignes) comme les signaux WEDGE, des capteurs de
 température, le numéro du canal etc. Une frame contient 128 lignes au
 total.</p>
 <div class="img-single">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%205.png" alt="image 5.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%205.png" alt="image 5.png" />
 </div>
 <h3 id="processus-de-traitement-du-signal">Processus de traitement du
 signal</h3>
@@ -172,7 +172,7 @@ plt.imshow(image, cmap=&quot;gray&quot;, vmin=bas, vmax=haut)
 plt.show()</code></pre>
 <p>Et voici le résultat sur noaa3.wav:</p>
 <div class="img-single">
-<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%206.png" alt="image 6.png" />
+<img src="_sources/D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%206.png" alt="image 6.png" />
 </div>
 <p>On voit avec ce premier résultat les faiblesses du code. Le début
 d’une ligne de l’image correspond au début de l’échantillon du signal,
