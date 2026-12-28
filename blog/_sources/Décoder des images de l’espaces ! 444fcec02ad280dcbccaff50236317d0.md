@@ -37,4 +37,6 @@ Voici une explication d’une frame APT
 
 ![image 4.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%204.png)
 
-Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal contient différentes données de télémétrie et de synchronisation et 2 images, choisi par le satellite. APT à donc 2 canaux vidéo. Chaque ligne de l’image totale transmise (canal 1 et 2) dure 0.5 sec donc 0.25 seconde par image. Chaque “trame” de 0.25 secondes contient un signal de synchronisation, un espace vide (complètement noir ou complètement blanc), marqué toute les minute par un trait de couleurs opposée (traits blanc si vide noir, trait noir si vide blanc).
+Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal transmet 2 images chacune sur un canal, choisi par le satellite. Chaque ligne de l’image totale transmise (canal 1 et 2) dure 0.5 sec donc 0.25 seconde par image. Chaque segments de 0.25 secondes contient un signal de synchronisation, un espace vide (complètement noir ou complètement blanc) marqué toute les minute par un trait de couleurs opposée (traits blanc si vide noir, trait noir si vide blanc), les pixels de l’image du canal choisi, et des info de télémétrie (signaux WEDGE, capteurs de température du capteurs, numéro du canal). Une frame est un
+
+![image 5.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%205.png)
