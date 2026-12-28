@@ -41,6 +41,6 @@ Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal tra
 
 ![image 5.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%205.png)
 
-### Démodulation
+### Processus de traitement du signal
 
-La première étape est d’obtenir un signal numérique propre et lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz
+La première étape est d’obtenir un signal numérique propre et lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz, donc la première chose à faire est d’isoler uniquement les variation d’amplitude, qui contiennent les données de l’images. Dans un second temps, o
