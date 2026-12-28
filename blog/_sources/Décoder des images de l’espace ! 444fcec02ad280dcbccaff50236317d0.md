@@ -115,4 +115,4 @@ Et voici le résultat sur noaa3.wav:
 
 ![image 6.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%206.png)
 
-On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne.
+On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne. Malgré tout, pour un premier essai je suis content je trouve ça cool!  Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les
