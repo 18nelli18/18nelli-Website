@@ -3,6 +3,8 @@
 <!-- date: 28/12/2026 -->
 <!-- modified: 29/12/2026 -->
 
+Lien git du projet :  [https://github.com/18nelli18/APTDecode](https://github.com/18nelli18/APTDecode)
+
 *Lundi 28 décembre 2026*
 
 J’ai 3h de route en voiture a occuper et j’ai voulu faire un mini projet qui me change un peu de ce que je fais d’habitude, sans utiliser l’IA pour vérifier si je suis finito ou pas.
@@ -115,4 +117,8 @@ Et voici le résultat sur noaa3.wav:
 
 ![image 6.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%206.png)
 
-On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne. Malgré tout, pour un premier essai je suis content je trouve ça cool!  Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les décalages, ajouter du traitement d’image pour augmenter les détails, et changer la methode de démodulation en utilisant la transformée d’Hilbert
+On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne. Malgré tout, pour un premier essai je suis content je trouve ça cool!
+
+Savoir que des satellites
+
+Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les décalages, ajouter du traitement d’image pour augmenter les détails, et changer la methode de démodulation en utilisant la transformée d’Hilbert plutôt que la moyenne glissante ( qui cause de léger damier sur l’image)
