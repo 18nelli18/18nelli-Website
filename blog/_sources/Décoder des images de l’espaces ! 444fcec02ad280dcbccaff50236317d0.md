@@ -9,6 +9,8 @@ J’ai 3h de route en voiture a occuper et j’ai voulu faire un mini projet qui
 
 J’ai commencé par lire les fiches wikipedia du APT. Puis j’ai trouvé le pdf ***Users Guide Building Receive Stations March (2009)***, qui résume sur une centaine de page des systèmes utilisé par les satellites pour transmettre leurs images à la terres, dont le APT, ainsi que quelque principe utile pour tous ceux qui souhaite les recevoir et les décodé.
 
-Le système APT à été conçu pour transmettre des images capable d’être reçu facilement sur des équipements peu couteux. Il est utilisé pour la première fois dans l’espace par le satellite TIROS-8 envoyé en orbite en 1963, chargé d’envoyé des images visibles et infrarouge de la terre pour valider l’utilisation de l’APT dans la transmission d’image météorologique. Sa mission s’est rapidement terminé (la camera infrarouge
+Le système APT à été conçu pour transmettre des images capable d’être reçu facilement sur des équipements peu couteux. Il est utilisé pour la première fois dans l’espace par le satellite TIROS-8 envoyé en orbite en 1963, chargé d’envoyé des images visibles et infrarouge de la terre pour valider l’utilisation de l’APT dans la transmission d’image météorologique. Sa mission s’est terminé en 1964, quelques mois après son lancement car la camera infrarouge se dégradais, et à été définitivement désactivé en 1967 😔. On peut toujours observer
 
 ![image.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image.png)
+
+![image 1.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%201.png)
