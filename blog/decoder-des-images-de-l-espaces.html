@@ -98,11 +98,22 @@ total.</p>
 </div>
 <h3 id="processus-de-traitement-du-signal">Processus de traitement du
 signal</h3>
+<ol type="1">
+<li><strong>Démodulation et conversion numériques</strong></li>
+</ol>
 <p>La première étape est d’obtenir un signal numérique propre et
 lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz,
 donc la première chose à faire est d’isoler uniquement les variation
 d’amplitude, qui contiennent les données de l’images. Dans un second
-temps, o</p>
+temps, on doit convertir ces variation d’amplitude (donnée analogiques),
+en valeurs numériques.</p>
+<ol type="1">
+<li><strong>Traitements numériques</strong></li>
+</ol>
+<p>Une fois des valeurs numériques discrètes obtenues, on doit pouvoir
+segmenté nos différents trames pour afficher de manière cohérente notre
+image, en reconnaissance le début de chaque lignes dans notre signal
+numérique.</p>
     </article>
   </body>
 </html>

@@ -43,4 +43,10 @@ Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal tra
 
 ### Processus de traitement du signal
 
-La première étape est d’obtenir un signal numérique propre et lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz, donc la première chose à faire est d’isoler uniquement les variation d’amplitude, qui contiennent les données de l’images. Dans un second temps, o
+1. **Démodulation et conversion numériques**
+
+La première étape est d’obtenir un signal numérique propre et lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz, donc la première chose à faire est d’isoler uniquement les variation d’amplitude, qui contiennent les données de l’images. Dans un second temps, on doit convertir ces variation d’amplitude (donnée analogiques), en valeurs numériques.
+
+1. **Traitements numériques**
+
+Une fois des valeurs numériques discrètes obtenues, on doit pouvoir segmenté nos différents trames pour afficher de manière cohérente notre image, en reconnaissance le début de chaque lignes dans notre signal numérique.
