@@ -50,3 +50,5 @@ La première étape est d’obtenir un signal numérique propre et lisible. Le s
 1. **Traitements numériques**
 
 Une fois des valeurs numériques discrètes obtenues, on doit pouvoir segmenté nos différents trames pour afficher de manière cohérente notre image, en reconnaissance le début de chaque lignes dans notre signal numérique.
+
+### Code
