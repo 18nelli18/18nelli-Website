@@ -110,3 +110,7 @@ plt.imsave("image.png", image, cmap="gray", vmin=bas, vmax=haut)
 plt.imshow(image, cmap="gray", vmin=bas, vmax=haut)
 plt.show()
 ```
+
+Et voici le résultat sur noaa3.wav:
+
+![image 6.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%206.png)
