@@ -115,6 +115,60 @@ segmenté nos différents trames pour afficher de manière cohérente notre
 image, en reconnaissance le début de chaque lignes dans notre signal
 numérique.</p>
 <h3 id="code">Code</h3>
+<p>Voici une première version de décodage du signal.</p>
+<pre class="python"><code>#APTDecode
+#
+# Ce programme est conçu pour décoder les signaux APT (Automatic Picture Transmission) émis par les satellites météorologiques NOAA. 
+# Il prend en entrée un fichier audio contenant le signal APT et produit une image correspondante.
+
+import wave
+import numpy as np # Traitement numérique du signal
+import matplotlib.pyplot as plt
+
+# Etape 1 : Lecture du fichier audio
+sig = wave.open(&#39;noaa3.wav&#39;,&#39;rb&#39;)
+frame_rate = sig.getframerate()
+print(&quot;Nombre de canaux audio : &quot;, sig.getnchannels())
+print(&quot;Fréquence d&#39;échantillonnage : &quot;, sig.getframerate())
+print(&quot;Nombre d&#39;échantillons : &quot;, sig.getnframes())
+print(&quot;Taille (en octets) d&#39;un échantillons &quot;, sig.getsampwidth())
+
+sig_tab = np.frombuffer(sig.readframes(sig.getnframes()), dtype=np.int16).astype(float) # tab des échantillons en float
+
+# Etape 2 : Démodulation du signal APT
+abs_sig_tab = np.abs(sig_tab) # Valeur absolue du signal APT
+#weight = [0.2,0.2,0.2,0.2,0.2] 
+weight = [0.5,0.5]
+demodulated_signal = np.convolve(abs_sig_tab, weight, mode=&#39;same&#39;) 
+
+# Etape 3 : Traitement numérique du signal 
+#   On sait que chaque ligne de l&#39;image apt est composée de 2080 pixels
+#   Le satellite envoie une ligne toutes les 0.5 seconde, soit 2 lignes par seconde, ou 4160 pixels par seconde.
+#   Ici la freq d&#39;échantillonnage est à 11025 Hz, c&#39;est à dire que pour 1 seconde on à 11025 échantillons. 
+#   Donc on sait qu&#39;un pixel est représenté par 11025/4160 = 2.65 échantillons.
+
+pixel_size = frame_rate / 4160  # durée d&#39;un pixel en échantillons
+nb_pixels = len(demodulated_signal) / pixel_size # combien de pixel on a dans notre signal
+
+pixels_indices = np.arange(nb_pixels) # on crée un tableau allant de 0 à notre nombre de pixel
+pixels_positions= pixels_indices * pixel_size # 0; 2,65; 5,30 etc.
+
+cases = pixels_positions.astype(int) # la case 2,65 n&#39;existe pas dans un tableau, donc on prends l&#39;entier inférieur
+pixels_tab=demodulated_signal[cases]
+
+
+# Etape 4 : on coupe le ruban tous les 2080 pixels et on empile les lignes
+    # On retire les lignes incomplètes
+nb_lignes = len(pixels_tab) // 2080 
+pixels_tab = pixels_tab[:nb_lignes * 2080] 
+
+image = pixels_tab.reshape(nb_lignes, 2080) # reshape crée à partir d&#39;une grande ligne, un decoupage de ligne d&#39;une taille spécifiée
+
+# Etape 5 : affichage
+bas, haut = np.percentile(image, [1, 99]) # on ignore les valeurs extrêmes
+plt.imsave(&quot;image.png&quot;, image, cmap=&quot;gray&quot;, vmin=bas, vmax=haut)
+plt.imshow(image, cmap=&quot;gray&quot;, vmin=bas, vmax=haut)
+plt.show()</code></pre>
     </article>
   </body>
 </html>
