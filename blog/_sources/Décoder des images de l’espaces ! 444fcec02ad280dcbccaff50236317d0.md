@@ -5,7 +5,7 @@
 
 *Lundi 28 décembre 2026*
 
-J’ai 3h de route en voiture a occuper et j’ai voulu faire un mini projet qui me change un peu de ce que je fais d’habitude.
+J’ai 3h de route en voiture a occuper et j’ai voulu faire un mini projet qui me change un peu de ce que je fais d’habitude, sans utiliser l’IA pour me prouver à moi même que je suis pas encore devenu
 
 J’ai commencé par lire les fiches wikipedia du APT. Puis j’ai trouvé le pdf ***Users Guide Building Receive Stations March (2009)***, qui résume sur une centaine de page des systèmes utilisé par les satellites pour transmettre leurs images à la terres, dont le APT, ainsi que quelque principe utile pour tous ceux qui souhaite les recevoir et les décodé.
 
@@ -115,4 +115,4 @@ Et voici le résultat sur noaa3.wav:
 
 ![image 6.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%206.png)
 
-On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation.
+On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne.
