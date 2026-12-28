@@ -43,4 +43,4 @@ Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal tra
 
 ### Démodulation
 
-La première étape est d’obtenir un signal numérique propre et lisible. Le signal arrive sur une porteuse à 2400Hz
+La première étape est d’obtenir un signal numérique propre et lisible. Le signal est modulé en amplitude sur une porteuse à 2400Hz
