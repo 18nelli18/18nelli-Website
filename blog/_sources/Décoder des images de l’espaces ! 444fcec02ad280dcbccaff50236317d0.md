@@ -9,6 +9,8 @@ J’ai 3h de route en voiture a occuper et j’ai voulu faire un mini projet qui
 
 J’ai commencé par lire les fiches wikipedia du APT. Puis j’ai trouvé le pdf ***Users Guide Building Receive Stations March (2009)***, qui résume sur une centaine de page des systèmes utilisé par les satellites pour transmettre leurs images à la terres, dont le APT, ainsi que quelque principe utile pour tous ceux qui souhaite les recevoir et les décodé.
 
+### Contexte
+
 Le système APT à été conçu pour transmettre des images capable d’être reçu facilement sur des équipements peu couteux. Il est utilisé pour la première fois dans l’espace par le satellite TIROS-8 envoyé en orbite en 1963, chargé d’envoyé des images visibles et infrarouge de la terre pour valider l’utilisation de l’APT dans la transmission d’image météorologique :
 
 ![image.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image.png)
@@ -28,3 +30,7 @@ J’ai récupérer sur ce [repo git](https://github.com/0jk6/noaa-apt-decoder) u
 En passant le signal dans un décoder APT, on obtient le résultat que je cherche à reproduire:
 
 ![image 3.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%203.png)
+
+### Caractéristique
+
+Un signal APT est modulé en amplitude par une porteuse à 2400Hz.
