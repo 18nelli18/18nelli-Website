@@ -21,4 +21,10 @@ Sa mission s’est terminé en 1964, quelques mois après son lancement car la c
 
 La partie “radio”, capté le signal avec une antenne etc, à l’aire super interessante et peut être que je m’y pencherai une autre fois, mais étant donné que je suis sur l’A87 bloqué dans la place du coffre entre une valise et un sac à dos, je vais me tenir à la partie traitement numérique du signal.
 
-J’ai récuperer sur
+J’ai récupérer sur ce [repo git](https://github.com/0jk6/noaa-apt-decoder) un fichier APT qui sera le signal à traiter pour ce projet :
+
+[noaa3.wav](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/noaa3.wav)
+
+En passant le signal dans un décoder APT, on obtient le résultat que je cherche à reproduire:
+
+![image 3.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%203.png)
