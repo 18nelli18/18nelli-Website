@@ -33,4 +33,8 @@ En passant le signal dans un décoder APT, on obtient le résultat que je cherch
 
 ### Caractéristique
 
-Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal contient différentes données de télémétrie et de synchronisation et 2 images, choisi par le satellite. APT à donc 2 canaux vidéo.
+Voici une explication d’une frame APT
+
+![image 4.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espaces%20%21/image%204.png)
+
+Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal contient différentes données de télémétrie et de synchronisation et 2 images, choisi par le satellite. APT à donc 2 canaux vidéo. Chaque ligne
