@@ -119,6 +119,8 @@ Et voici le résultat sur noaa3.wav:
 
 On voit avec ce premier résultat les faiblesses du code. Le début d’une ligne de l’image correspond au début de l’échantillon du signal, sans tenir compte de la synchronisation, ce qui crée un décalage pour chaque ligne. Malgré tout, pour un premier essai je suis content je trouve ça cool!
 
-Savoir que des satellites
+Savoir que des satellites remplis de composants, de technologie de l’époques et d’histoire erre dans l’espace me rends un peu triste. Aussi je suis un peu dégouté de ne pas avoir fait ce projet plus tôt. J’aurai pu tenter de me faire un petit setup radio amateur pour capter des vraies trames APT, plutot que de travailler uniquement sur des wav archivés.
 
 Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les décalages, ajouter du traitement d’image pour augmenter les détails, et changer la methode de démodulation en utilisant la transformée d’Hilbert plutôt que la moyenne glissante ( qui cause de léger damier sur l’image)
+
+Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des images plus nettes et en couleurs.
