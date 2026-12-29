@@ -123,4 +123,4 @@ Savoir que des satellites remplis de composants, de technologie de l’époques 
 
 Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les décalages, ajouter du traitement d’image pour augmenter les détails, et changer la methode de démodulation en utilisant la transformée d’Hilbert plutôt que la moyenne glissante ( qui cause de léger damier sur l’image)
 
-Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des images plus nettes et en couleurs. Ça serait beaucoup plus difficile étant donné que la modulation n’est plus en AM mais en QPSK (modulation numérique). On verra si j’ai la déter…..
+Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des images plus nettes et en couleurs. Ça serait beaucoup plus difficile étant donné que la modulation n’est plus en AM mais en QPSK (modulation numérique) donc ça pourrai me prendre pas mal de jours voir de mois jsp. On verra si j’ai la déter…..
