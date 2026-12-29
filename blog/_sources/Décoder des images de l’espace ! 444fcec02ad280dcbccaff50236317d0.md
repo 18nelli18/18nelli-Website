@@ -17,7 +17,7 @@ Le système APT à été conçu pour transmettre des images capable d’être re
 
 ![image.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image.png)
 
-Sa mission s’est terminé en 1964, quelques mois après son lancement car la camera infrarouge se dégradais, et à été définitivement désactivé en 1967 😔. On peut toujours consulter sur **[ce site](https://www.n2yo.com/?s=716&live=1)** sa position en temps réel et son orbite.
+Sa mission s’est terminé en 1964, quelques mois après son lancement car la camera APT se dégradais, et à été définitivement désactivé en 1967 😔. On peut toujours consulter sur **[ce site](https://www.n2yo.com/?s=716&live=1)** sa position en temps réel et son orbite.
 
 ![image 1.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%201.png)
 
@@ -39,7 +39,7 @@ Voici une explication d’une frame APT
 
 ![image 4.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%204.png)
 
-Un signal APT est modulé en amplitude par une porteuse à 2400Hz. Un signal transmet 2 images chacune sur un canal, choisi par le satellite. Chaque ligne de l’image totale transmise (canal 1 et 2) dure 0.5 sec donc 0.25 seconde par image. Chaque segments de 0.25 secondes contient un signal de synchronisation, un espace vide (complètement noir ou complètement blanc) marqué toute les minute par un trait de couleurs opposée (traits blanc si vide noir, trait noir si vide blanc), les pixels de l’image du canal choisi, et des info de télémétrie (chaque info prends 8 lignes) comme les signaux WEDGE, des capteurs de température, le numéro du canal etc. Une frame contient 128 lignes au total.
+Un signal APT module en amplitude une porteuse à 2400Hz. Un signal transmet 2 images chacune sur un canal, choisi par le satellite. Chaque ligne de l’image totale transmise (canal 1 et 2) dure 0.5 sec donc 0.25 seconde par image. Chaque segments de 0.25 secondes contient un signal de synchronisation, un espace vide (complètement noir ou complètement blanc) marqué toute les minute par un trait de couleurs opposée (traits blanc si vide noir, trait noir si vide blanc), les pixels de l’image du canal choisi, et des info de télémétrie (chaque info prends 8 lignes) comme les signaux WEDGE, des capteurs de température, le numéro du canal etc. Une frame contient 128 lignes au total.
 
 ![image 5.png](D%C3%A9coder%20des%20images%20de%20l%E2%80%99espace%20%21/image%205.png)
 
@@ -123,4 +123,4 @@ Savoir que des satellites remplis de composants, de technologie de l’époques 
 
 Par la suite je pourrais améliorer un peu le tout en implémentant la synchronisation pour corriger les décalages, ajouter du traitement d’image pour augmenter les détails, et changer la methode de démodulation en utilisant la transformée d’Hilbert plutôt que la moyenne glissante ( qui cause de léger damier sur l’image)
 
-Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des images plus nettes et en couleurs.
+Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des images plus nettes et en couleurs. Ça serait beaucoup plus difficile étant donné que la modulation n’est plus en AM mais en QPSK (modulation numérique). On verra si j’ai la déter…..
