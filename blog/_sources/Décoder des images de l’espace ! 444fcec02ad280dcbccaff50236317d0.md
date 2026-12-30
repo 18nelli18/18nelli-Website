@@ -55,7 +55,7 @@ Une fois des valeurs numériques discrètes obtenues, on doit pouvoir segmenté 
 
 ### Code
 
-Voici une première version de décodage du signalm
+Voici une première version de décodage du signal :
 
 ```python
 #APTDecode
@@ -127,4 +127,4 @@ Pourquoi pas creuser le LRPT, successeur du APT qui permet d’obtenir des image
 
 *Mardi 29 décembre*
 
-J’ai ajouté à mon code
+J’ai ajouté à mon code la synchronisation de l’image !  J’ai essayé d’expliquer le fonctionnement en commentaire.
